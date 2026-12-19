@@ -4,7 +4,6 @@ Research Master's student in Artificial Intelligence and Data Analytics at ISITC
 
 Most of my work is about AI for healthcare, and about one question in particular: how do you make a model you can actually trust? In practice that means medical chatbots that answer from real sources and admit when they can't, multi-agent systems where a doctor keeps the final say, and federated learning so hospitals can train together without sharing patient data.
 
-My Master's thesis will be on retinal OCT for detecting neurodegenerative diseases.
 
 ## Projects
 
