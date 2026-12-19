@@ -4,6 +4,7 @@ Research Master's student in Artificial Intelligence and Data Analytics at ISITC
 
 Most of my work is about AI for healthcare, and about one question in particular: how do you make a model you can actually trust? In practice that means medical chatbots that answer from real sources and admit when they can't, multi-agent systems where a doctor keeps the final say, and federated learning so hospitals can train together without sharing patient data.
 
+My Master's thesis will be on retinal OCT for detecting neurodegenerative diseases.
 
 ## Projects
 
@@ -14,7 +15,7 @@ Most of my work is about AI for healthcare, and about one question in particular
 | [rafiq-arxiv-bot](https://github.com/farahtoumi/rafiq-arxiv-bot) | Telegram bot that follows new AI papers on arXiv and answers questions about them in three languages | Jina embeddings and a relevance threshold, so it says "I don't know" instead of inventing |
 | [learn-ai-learner-profiling](https://github.com/farahtoumi/learn-ai-learner-profiling) | Predicting student performance and building learner profiles | Macro-F1 0.75 in 5-fold CV, against 0.44 for the majority baseline |
 | [customer-segmentation-online-retail](https://github.com/farahtoumi/customer-segmentation-online-retail) | Segmentation of 4,321 online retail customers | RFM features, hierarchical clustering, K-Means, and Fuzzy C-Means written from scratch |
-| FedLearn (soon) | Federated breast cancer diagnosis between Java hospitals and a Python aggregator over CORBA | 0.979 accuracy, the same as centralized training, without moving any patient data |
+| [fedlearn-corba](https://github.com/farahtoumi/fedlearn-corba) | Federated breast cancer diagnosis between Java hospitals and a Python aggregator over CORBA | 0.979 accuracy, the same as centralized training, without moving any patient data |
 
 ## Awards
 
@@ -44,7 +45,7 @@ Outside of code, I'm president of the Red Crescent and AUF clubs at ISITCom, a m
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat" alt="SQL Server"/>
 
 **Tools**  
- <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions"/>  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter"/> <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=black" alt="Google Colab"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter"/> <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=black" alt="Google Colab"/>
 
 ## Contact
 
